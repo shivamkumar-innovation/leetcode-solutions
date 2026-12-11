@@ -375,6 +375,7 @@
 | [1871-jump-game-vii](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/1871-jump-game-vii) |
 | [2063-vowels-of-all-substrings](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2063-vowels-of-all-substrings) |
 | [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2434-using-a-robot-to-print-the-lexicographically-smallest-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |
@@ -716,6 +717,7 @@
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [3983-subsequence-after-one-replacement](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Graph Theory
 |  |
 | ------- |
