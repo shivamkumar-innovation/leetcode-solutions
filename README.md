@@ -123,6 +123,7 @@
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2101-detonate-the-maximum-bombs](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2101-detonate-the-maximum-bombs) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2295-replace-elements-in-an-array](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2407-longest-increasing-subsequence-ii) |
@@ -280,6 +281,7 @@
 | [1345-jump-game-iv](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/1345-jump-game-iv) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/1857-largest-color-value-in-a-directed-graph) |
+| [2295-replace-elements-in-an-array](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2336-smallest-number-in-infinite-set](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2336-smallest-number-in-infinite-set) |
 | [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2434-using-a-robot-to-print-the-lexicographically-smallest-string) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2799-count-complete-subarrays-in-an-array) |
@@ -1005,6 +1007,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/shivamkumar-innovation/leetcode-solutions/tree/master/3360-stone-removal-game) |
 ## Quicksort
 |  |
